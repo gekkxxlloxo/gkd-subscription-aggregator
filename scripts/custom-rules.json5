@@ -157,7 +157,7 @@
       groups: [
         {
           key: 9008,
-          name: '小程序促销弹窗-关闭X-FamilyMart(快照定制)',
+          name: '全屏广告-小程序-全家FamilyMart促销弹窗-关闭X(快照定制)',
           activityIds: ['.plugin.appbrand.ui.AppBrandUI'],
           rules: [
             {
@@ -172,7 +172,7 @@
         },
         {
           key: 9009,
-          name: '小程序促销弹窗-关闭X-银泰(快照定制)',
+          name: '全屏广告-小程序-银泰代金券弹窗-关闭X(快照定制)',
           activityIds: ['.plugin.appbrand.ui.AppBrandUI'],
           rules: [
             {
@@ -187,7 +187,7 @@
         },
         {
           key: 9010,
-          name: '小程序顶部横幅广告-关闭X(快照定制)',
+          name: '局部广告-小程序-顶部横幅广告-关闭X(快照定制)',
           activityIds: ['.plugin.appbrand.ui.AppBrandUI'],
           rules: [
             {
@@ -203,7 +203,7 @@
         },
         {
           key: 9013,
-          name: '小程序优惠券促销弹窗-右上角关闭X(快照定制)',
+          name: '全屏广告-小程序-瑞幸优惠券弹窗-右上角关闭X(快照定制)',
           activityIds: ['.plugin.appbrand.ui.AppBrandUI'],
           rules: [
             {
@@ -219,7 +219,7 @@
         },
         {
           key: 9014,
-          name: '小程序福利轮播弹窗-底部中央关闭X(快照定制)',
+          name: '全屏广告-小程序-e充电福利轮播弹窗-底部中央关闭X(快照定制)',
           activityIds: ['.plugin.appbrand.ui.AppBrandUI'],
           rules: [
             {
@@ -235,7 +235,7 @@
         },
         {
           key: 9015,
-          name: '小程序顶部横幅广告-右上角关闭X(快照定制)',
+          name: '局部广告-小程序-e充电顶部横幅-右上角关闭X(快照定制)',
           activityIds: ['.plugin.appbrand.ui.AppBrandUI'],
           rules: [
             {
