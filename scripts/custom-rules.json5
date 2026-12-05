@@ -203,6 +203,28 @@
         },
       ],
     },
+    {
+      id: 'com.gotokeep.keep',
+      name: 'Keep',
+      groups: [
+        {
+          key: 9012,
+          name: '首页会员营销弹窗-底部中央关闭X(快照定制)',
+          activityIds: ['.refactor.business.main.activity.MainActivity'],
+          rules: [
+            {
+              // 首页会员营销弹窗（双12年卡 / 体测跳绳等）底部正中央浅色圆形关闭钮
+              // 快照验证(2026-12-05, Keep 9.1.20, OP595DL1): 节点8 ImageView vid=imgClose clickable=true
+              // bounds 656,2454-784,2582 (128x128)，水平居中 x=720，位于弹窗主体正下方
+              // 与节点4 vid=container(弹窗主体 140,746-1300,2294) 同级相邻兄弟
+              // 用 container 兄弟前缀，避免命中首页信息流里同名 vid=imgClose(其前置兄弟为 textAdTag)
+              matches: '[vid="container"] + [vid="imgClose"][clickable=true]',
+              action: 'clickCenter',
+            },
+          ],
+        },
+      ],
+    },
   ],
   globalGroups: [],
 }
