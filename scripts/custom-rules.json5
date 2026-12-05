@@ -201,6 +201,22 @@
             },
           ],
         },
+        {
+          key: 9013,
+          name: '小程序优惠券促销弹窗-右上角关闭X(快照定制)',
+          activityIds: ['.plugin.appbrand.ui.AppBrandUI'],
+          rules: [
+            {
+              // 微信小程序/H5 优惠券促销弹窗(瑞幸巴拿拿拿铁券)右上角外侧白色圆圈 X
+              // H5 广告: X 是 WebView 内 TextView，text=私用区\ue62a，clickable=false
+              // 快照验证(2026-12-05, AppBrandUI00, 1440x3168): 节点336 id=8706d0ef--homeUsualPopClose
+              // bounds 1240,544-1384,688 (144x144)，父级节点335 id=a1308b66--homeUsualCenterPopMobile(弹窗主体)
+              // id 前缀为 WebView 注入的随机 hash，用 ~= 正则匹配稳定后缀；父级弹窗主体前缀限定
+              matches: '[id~="homeUsualCenterPopMobile"] > [id~="homeUsualPopClose"]',
+              action: 'clickCenter',
+            },
+          ],
+        },
       ],
     },
     {
