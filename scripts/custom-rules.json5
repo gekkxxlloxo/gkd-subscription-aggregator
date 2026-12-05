@@ -217,6 +217,37 @@
             },
           ],
         },
+        {
+          key: 9014,
+          name: '小程序福利轮播弹窗-底部中央关闭X(快照定制)',
+          activityIds: ['.plugin.appbrand.ui.AppBrandUI'],
+          rules: [
+            {
+              // 微信小程序/H5 福利轮播弹窗(国网e充电 12月福利)底部正中央白色圆圈 X
+              // H5 广告: X 是 WebView 内 android.widget.Image，无 id/vid，clickable=false
+              // 快照验证(2026-12-05, AppBrandUI01, 1440x3168): 节点1078 Image 656,2368-784,2500 (128x132)
+              // 父级节点1077 View 576,2208-864,2500 (288x292)，弹窗主体1059 内与页码"4 / 6"(节点1076)同级
+              // 全树该尺寸父容器与子图均唯一；Image 标签与 9010 的 ImageView 标签错开，不冲突
+              matches: 'View[width>275][width<300][height>280][height<300] > Image[width>118][width<138][height>120][height<140]',
+              action: 'clickCenter',
+            },
+          ],
+        },
+        {
+          key: 9015,
+          name: '小程序顶部横幅广告-右上角关闭X(快照定制)',
+          activityIds: ['.plugin.appbrand.ui.AppBrandUI'],
+          rules: [
+            {
+              // 微信小程序/H5 地图页顶部全宽活动横幅(年末钜惠)右上角白色 X
+              // H5 广告: X 是 WebView 内 android.widget.Image，无 id/vid，clickable=false
+              // 快照验证(2026-12-05, AppBrandUI01, 1440x3168): 节点70 Image 1288,408-1364,484 (76x76)
+              // 父级节点54 View 0,380-1440,648 (1440x268) 全宽横幅容器
+              matches: 'View[width>1380][height>250][height<280] > Image[width>70][width<82][height>70][height<82]',
+              action: 'clickCenter',
+            },
+          ],
+        },
       ],
     },
     {
