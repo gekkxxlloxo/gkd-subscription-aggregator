@@ -36648,6 +36648,19 @@
             },
           ],
         },
+        {
+          key: 9017,
+          name: "金币中心-左上角返回键(快照定制)",
+          activityIds: [
+            "com.kugou.android.app.MediaActivity",
+          ],
+          rules: [
+            {
+              matches: "ViewGroup[clickable=true][left=0][width>140][width<170][height>140][height<170]",
+              action: "clickCenter",
+            },
+          ],
+        },
       ],
     },
     {
@@ -75619,7 +75632,7 @@
     },
   ],
   metadata: {
-    generatedAt: "2026-12-06T09:45:36Z",
+    generatedAt: "2026-12-06T10:43:46Z",
     totalApps: 1178,
     totalGlobalGroups: 16,
     sourceCount: 19,
