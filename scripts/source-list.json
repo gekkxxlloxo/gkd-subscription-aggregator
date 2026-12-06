@@ -203,6 +203,17 @@
       "priority": "low",
       "enabled": true,
       "status": "active"
+    },
+    {
+      "name": "Moralts",
+      "url": "https://raw.githubusercontent.com/Moralts/GKD_subscription/main/dist/gkd.json5",
+      "mirror_urls": [
+        "https://cdn.jsdelivr.net/gh/Moralts/GKD_subscription@main/dist/gkd.json5"
+      ],
+      "description": "个人自用补充订阅，新增唔姆开屏跳过；KOOK/中国移动/作业帮等已被其他源覆盖",
+      "priority": "low",
+      "enabled": true,
+      "status": "active"
     }
   ],
   "settings": {
