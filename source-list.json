@@ -159,6 +159,50 @@
       "priority": "low",
       "enabled": true,
       "status": "active"
+    },
+    {
+      "name": "xiaobaiba999-SkipAd",
+      "url": "https://raw.githubusercontent.com/xiaobaiba999/skip-ad-subscription/main/dist/gkd.json5",
+      "mirror_urls": [
+        "https://cdn.jsdelivr.net/gh/xiaobaiba999/skip-ad-subscription@main/dist/gkd.json5"
+      ],
+      "description": "开屏卫士订阅，补充携程飞猪银行出行等 22 个开屏广告应用",
+      "priority": "low",
+      "enabled": true,
+      "status": "active"
+    },
+    {
+      "name": "lisrain",
+      "url": "https://raw.githubusercontent.com/lisrain/GKD_subscription/main/dist/gkd.json5",
+      "mirror_urls": [
+        "https://cdn.jsdelivr.net/gh/lisrain/GKD_subscription@main/dist/gkd.json5"
+      ],
+      "description": "自用补充订阅，补充京东快递微信输入法智谱清言等 7 个应用",
+      "priority": "low",
+      "enabled": true,
+      "status": "active"
+    },
+    {
+      "name": "CKylinMC",
+      "url": "https://raw.githubusercontent.com/CKylinMC/gkd-rule-extras/main/dist/cky-gkd-rules.json",
+      "mirror_urls": [
+        "https://fastly.jsdelivr.net/gh/ckylinmc/gkd-rule-extras@main/dist/cky-gkd-rules.json"
+      ],
+      "description": "补充规则库，补充便利蜂北京银行KOOK等 5 个应用",
+      "priority": "low",
+      "enabled": true,
+      "status": "active"
+    },
+    {
+      "name": "nisconder",
+      "url": "https://raw.githubusercontent.com/nisconder/Nisconder-GKD-Subscription/main/dist/gkd.json5",
+      "mirror_urls": [
+        "https://cdn.jsdelivr.net/gh/nisconder/Nisconder-GKD-Subscription@main/dist/gkd.json5"
+      ],
+      "description": "个人订阅，补充天眼查远方学车 2 个应用",
+      "priority": "low",
+      "enabled": true,
+      "status": "active"
     }
   ],
   "settings": {
