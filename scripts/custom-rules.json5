@@ -65,6 +65,22 @@
             },
           ],
         },
+        {
+          key: 9017,
+          name: '金币中心-左上角返回键(快照定制)',
+          activityIds: ['com.kugou.android.app.MediaActivity'],
+          rules: [
+            {
+              // 金币中心页左上角白色左箭头返回键
+              // Flutter/自绘渲染，无 text/desc/id/vid，靠位置+尺寸+层级定位
+              // 快照验证(2026-12-06, MediaActivity, 1440x3168): 节点394 ViewGroup clickable=true
+              // bounds 0,171-158,329 (158x158)，left=0 贴左缘，子节点395 箭头 60,216-128,284 (68x68)
+              // 全树 clickable 且 left=0 且 140~170 见方仅此一个，唯一命中
+              matches: 'ViewGroup[clickable=true][left=0][width>140][width<170][height>140][height<170]',
+              action: 'clickCenter',
+            },
+          ],
+        },
       ],
     },
     {
