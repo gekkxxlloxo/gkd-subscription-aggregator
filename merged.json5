@@ -53341,6 +53341,19 @@
             },
           ],
         },
+        {
+          key: 9019,
+          name: "全屏广告-小程序-汽车之家盲盒弹窗-右上角关闭X(快照定制)",
+          activityIds: [
+            ".plugin.appbrand.ui.AppBrandUI",
+          ],
+          rules: [
+            {
+              matches: "View[width>1060][width<1085][height>1320][height<1350] > Image[width>55][width<66][height>58][height<70]",
+              action: "clickCenter",
+            },
+          ],
+        },
       ],
     },
     {
@@ -75645,7 +75658,7 @@
     },
   ],
   metadata: {
-    generatedAt: "2026-12-06T16:00:35Z",
+    generatedAt: "2026-12-06T22:19:26Z",
     totalApps: 1178,
     totalGlobalGroups: 16,
     sourceCount: 19,
