@@ -53302,6 +53302,19 @@
             },
           ],
         },
+        {
+          key: 9016,
+          name: "全屏广告-小程序-瑞幸换购弹窗-底部关闭X(快照定制)",
+          activityIds: [
+            ".plugin.appbrand.ui.AppBrandUI",
+          ],
+          rules: [
+            {
+              matches: "[id~=\"onAddRecommend\"] + View[width>98][width<112][height>98][height<112]",
+              action: "clickCenter",
+            },
+          ],
+        },
       ],
     },
     {
@@ -74613,6 +74626,941 @@
       ],
     },
     {
+      id: "com.kwai.video",
+      name: "快手极速版",
+      groups: [
+        {
+          key: 0,
+          name: "开屏广告",
+          enable: true,
+          rules: [
+            {
+              matches: [
+                "@[text^=\"跳过\"]",
+                "@[desc*=\"跳过\"]",
+                "@[vid*=\"skip\"]",
+              ],
+              actionInterval: 1200,
+            },
+          ],
+        },
+      ],
+    },
+    {
+      id: "com.ctrip.android.view.ctriptrip",
+      name: "携程旅行",
+      groups: [
+        {
+          key: 0,
+          name: "开屏广告",
+          enable: true,
+          rules: [
+            {
+              matches: [
+                "@[text^=\"跳过\"]",
+                "@[desc*=\"跳过\"]",
+                "@[vid*=\"skip\"]",
+              ],
+              actionInterval: 1200,
+            },
+          ],
+        },
+      ],
+    },
+    {
+      id: "com.taobao.trip",
+      name: "飞猪",
+      groups: [
+        {
+          key: 0,
+          name: "开屏广告",
+          enable: true,
+          rules: [
+            {
+              matches: [
+                "@[text^=\"跳过\"]",
+                "@[desc*=\"跳过\"]",
+                "@[vid*=\"skip\"]",
+              ],
+              actionInterval: 1200,
+            },
+          ],
+        },
+      ],
+    },
+    {
+      id: "com.oppo.market",
+      name: "OPPO软件商店",
+      groups: [
+        {
+          key: 0,
+          name: "开屏广告",
+          enable: true,
+          rules: [
+            {
+              matches: [
+                "@[text^=\"跳过\"]",
+                "@[desc*=\"跳过\"]",
+                "@[vid*=\"skip\"]",
+              ],
+              actionInterval: 1200,
+            },
+          ],
+        },
+      ],
+    },
+    {
+      id: "com.chinamworld.BOCMB",
+      name: "建设银行",
+      groups: [
+        {
+          key: 0,
+          name: "开屏广告",
+          enable: true,
+          rules: [
+            {
+              matches: [
+                "@[text^=\"跳过\"]",
+                "@[desc*=\"跳过\"]",
+                "@[vid*=\"skip\"]",
+              ],
+              actionInterval: 1200,
+            },
+          ],
+        },
+      ],
+    },
+    {
+      id: "com.cmbchina.ccd.pluto.spongeactivity",
+      name: "招商银行",
+      groups: [
+        {
+          key: 0,
+          name: "开屏广告",
+          enable: true,
+          rules: [
+            {
+              matches: [
+                "@[text^=\"跳过\"]",
+                "@[desc*=\"跳过\"]",
+                "@[vid*=\"skip\"]",
+              ],
+              actionInterval: 1200,
+            },
+          ],
+        },
+      ],
+    },
+    {
+      id: "com.psbc.rpc",
+      name: "邮储银行",
+      groups: [
+        {
+          key: 0,
+          name: "开屏广告",
+          enable: true,
+          rules: [
+            {
+              matches: [
+                "@[text^=\"跳过\"]",
+                "@[desc*=\"跳过\"]",
+                "@[vid*=\"skip\"]",
+              ],
+              actionInterval: 1200,
+            },
+          ],
+        },
+      ],
+    },
+    {
+      id: "com.huochepiao.user",
+      name: "智行火车票",
+      groups: [
+        {
+          key: 0,
+          name: "开屏广告",
+          enable: true,
+          rules: [
+            {
+              matches: [
+                "@[text^=\"跳过\"]",
+                "@[desc*=\"跳过\"]",
+                "@[vid*=\"skip\"]",
+              ],
+              actionInterval: 1200,
+            },
+          ],
+        },
+      ],
+    },
+    {
+      id: "com.flightmanager.view",
+      name: "飞常准",
+      groups: [
+        {
+          key: 0,
+          name: "开屏广告",
+          enable: true,
+          rules: [
+            {
+              matches: [
+                "@[text^=\"跳过\"]",
+                "@[desc*=\"跳过\"]",
+                "@[vid*=\"skip\"]",
+              ],
+              actionInterval: 1200,
+            },
+          ],
+        },
+      ],
+    },
+    {
+      id: "com.t3go.passenger",
+      name: "T3出行",
+      groups: [
+        {
+          key: 0,
+          name: "开屏广告",
+          enable: true,
+          rules: [
+            {
+              matches: [
+                "@[text^=\"跳过\"]",
+                "@[desc*=\"跳过\"]",
+                "@[vid*=\"skip\"]",
+              ],
+              actionInterval: 1200,
+            },
+          ],
+        },
+      ],
+    },
+    {
+      id: "com.caocao.app",
+      name: "曹操出行",
+      groups: [
+        {
+          key: 0,
+          name: "开屏广告",
+          enable: true,
+          rules: [
+            {
+              matches: [
+                "@[text^=\"跳过\"]",
+                "@[desc*=\"跳过\"]",
+                "@[vid*=\"skip\"]",
+              ],
+              actionInterval: 1200,
+            },
+          ],
+        },
+      ],
+    },
+    {
+      id: "com.xs.fm",
+      name: "番茄畅听",
+      groups: [
+        {
+          key: 0,
+          name: "开屏广告",
+          enable: true,
+          rules: [
+            {
+              matches: [
+                "@[text^=\"跳过\"]",
+                "@[desc*=\"跳过\"]",
+                "@[vid*=\"skip\"]",
+              ],
+              actionInterval: 1200,
+            },
+          ],
+        },
+      ],
+    },
+    {
+      id: "com.zhangyue.read.iReader",
+      name: "掌阅",
+      groups: [
+        {
+          key: 0,
+          name: "开屏广告",
+          enable: true,
+          rules: [
+            {
+              matches: [
+                "@[text^=\"跳过\"]",
+                "@[desc*=\"跳过\"]",
+                "@[vid*=\"skip\"]",
+              ],
+              actionInterval: 1200,
+            },
+          ],
+        },
+      ],
+    },
+    {
+      id: "com.sina.news",
+      name: "新浪新闻",
+      groups: [
+        {
+          key: 0,
+          name: "开屏广告",
+          enable: true,
+          rules: [
+            {
+              matches: [
+                "@[text^=\"跳过\"]",
+                "@[desc*=\"跳过\"]",
+                "@[vid*=\"skip\"]",
+              ],
+              actionInterval: 1200,
+            },
+          ],
+        },
+      ],
+    },
+    {
+      id: "com.moji.mjweather",
+      name: "墨迹天气",
+      groups: [
+        {
+          key: 0,
+          name: "开屏广告",
+          enable: true,
+          rules: [
+            {
+              matches: [
+                "@[text^=\"跳过\"]",
+                "@[desc*=\"跳过\"]",
+                "@[vid*=\"skip\"]",
+              ],
+              actionInterval: 1200,
+            },
+          ],
+        },
+        {
+          key: 0,
+          name: "开屏广告",
+          enable: true,
+          rules: [
+            {
+              matches: [
+                "@[text^=\"跳过\"]",
+                "@[desc*=\"跳过\"]",
+                "@[vid*=\"skip\"]",
+              ],
+              actionInterval: 1200,
+            },
+          ],
+        },
+      ],
+    },
+    {
+      id: "com.tencent.qqpimsecure",
+      name: "腾讯手机管家",
+      groups: [
+        {
+          key: 0,
+          name: "开屏广告",
+          enable: true,
+          rules: [
+            {
+              matches: [
+                "@[text^=\"跳过\"]",
+                "@[desc*=\"跳过\"]",
+                "@[vid*=\"skip\"]",
+              ],
+              actionInterval: 1200,
+            },
+          ],
+        },
+      ],
+    },
+    {
+      id: "com.suning.mobile.ebuy",
+      name: "苏宁易购",
+      groups: [
+        {
+          key: 0,
+          name: "开屏广告",
+          enable: true,
+          rules: [
+            {
+              matches: [
+                "@[text^=\"跳过\"]",
+                "@[desc*=\"跳过\"]",
+                "@[vid*=\"skip\"]",
+              ],
+              actionInterval: 1200,
+            },
+          ],
+        },
+      ],
+    },
+    {
+      id: "com.mogujie",
+      name: "蘑菇街",
+      groups: [
+        {
+          key: 0,
+          name: "开屏广告",
+          enable: true,
+          rules: [
+            {
+              matches: [
+                "@[text^=\"跳过\"]",
+                "@[desc*=\"跳过\"]",
+                "@[vid*=\"skip\"]",
+              ],
+              actionInterval: 1200,
+            },
+          ],
+        },
+      ],
+    },
+    {
+      id: "com.ss.android.auto.automobile",
+      name: "懂车帝",
+      groups: [
+        {
+          key: 0,
+          name: "开屏广告",
+          enable: true,
+          rules: [
+            {
+              matches: [
+                "@[text^=\"跳过\"]",
+                "@[desc*=\"跳过\"]",
+                "@[vid*=\"skip\"]",
+              ],
+              actionInterval: 1200,
+            },
+          ],
+        },
+      ],
+    },
+    {
+      id: "com.mfw.roadbook",
+      name: "马蜂窝",
+      groups: [
+        {
+          key: 0,
+          name: "开屏广告",
+          enable: true,
+          rules: [
+            {
+              matches: [
+                "@[text^=\"跳过\"]",
+                "@[desc*=\"跳过\"]",
+                "@[vid*=\"skip\"]",
+              ],
+              actionInterval: 1200,
+            },
+          ],
+        },
+      ],
+    },
+    {
+      id: "com.sinovatech.unicom.ui.welcome.WelcomeActivity",
+      name: "中国联通",
+      groups: [
+        {
+          key: 0,
+          name: "开屏广告",
+          enable: true,
+          rules: [
+            {
+              matches: [
+                "@[text^=\"跳过\"]",
+                "@[desc*=\"跳过\"]",
+                "@[vid*=\"skip\"]",
+              ],
+              actionInterval: 1200,
+            },
+          ],
+        },
+      ],
+    },
+    {
+      id: "com.dp.android.elong",
+      name: "艺龙旅行",
+      groups: [
+        {
+          key: 0,
+          name: "开屏广告",
+          enable: true,
+          rules: [
+            {
+              matches: [
+                "@[text^=\"跳过\"]",
+                "@[desc*=\"跳过\"]",
+                "@[vid*=\"skip\"]",
+              ],
+              actionInterval: 1200,
+            },
+          ],
+        },
+      ],
+    },
+    {
+      id: "com.baidu.drive.app",
+      name: "百度网盘-国际版",
+      groups: [
+        {
+          key: 1,
+          name: "分段广告类-暂不开启安全备份",
+          rules: [
+            {
+              key: 1,
+              fastQuery: true,
+              activityIds: "com.baidu.netdisk.ui.NewQuickSettingsActivity",
+              matches: "@[vid=\"not_open\"][text=\"暂不开启\"][visibleToUser=true] - [vid=\"btn_text\"][text=\"开启安全备份\"]",
+              snapshotUrls: "https://i.gkd.li/i/25009631",
+            },
+            {
+              key: 2,
+              preKeys: [
+                1,
+              ],
+              actionDelay: 500,
+              fastQuery: true,
+              activityIds: "com.baidu.netdisk.ui.NewQuickSettingsActivity",
+              matches: "@[vid=\"dialog_button_cancel\"][text=\"暂不开启\"][visibleToUser=true] -2 [text=\"是否开启照片自动备份？\"]",
+            },
+          ],
+        },
+      ],
+    },
+    {
+      id: "com.jd.jdlogistic",
+      name: "京东快递",
+      groups: [
+        {
+          key: 1,
+          name: "开屏广告",
+          matchTime: 10000,
+          actionMaximum: 1,
+          resetMatch: "app",
+          rules: [
+            {
+              activityIds: ".flutter.HomeActivity",
+              matches: "@[desc=\"跳过\"][visibleToUser=true] - [desc=\"上滑或点击查看详情\"]",
+            },
+          ],
+        },
+        {
+          key: 2,
+          name: "局部类-自动关闭小组件提示",
+          desc: "自动关闭添加桌面小组件提示",
+          rules: [
+            {
+              activityIds: ".flutter.HomeActivity",
+              matches: "@ImageView[index=10] - [desc=\"去添加\"] <<n [desc=\"添加桌面小组件，寄件查件更方便~\"]",
+            },
+          ],
+        },
+        {
+          key: 3,
+          name: "弹窗类-首页弹窗",
+          matchTime: 10000,
+          actionMaximum: 1,
+          resetMatch: "app",
+          rules: [
+            {
+              activityIds: ".flutter.HomeActivity",
+              matches: "@ImageView[width<100][height<100][visibleToUser=true] <2 View",
+              snapshotUrls: "https://i.gkd.li/i/24786139",
+            },
+          ],
+        },
+      ],
+    },
+    {
+      id: "com.abjlvcha.main",
+      name: "绿茶VPN",
+      groups: [
+        {
+          key: 1,
+          name: "功能类-自动点击主页",
+          desc: "自动点击主页,避开导航推广",
+          actionCd: 500,
+          rules: [
+            {
+              matches: [
+                "[text=\"网址分类\"][left>0]",
+                "[vid=\"main_button_group\"]",
+              ],
+              fastQuery: true,
+              activityIds: [
+                "com.lvcha.main.activity.MainActivity",
+              ],
+            },
+          ],
+        },
+      ],
+    },
+    {
+      id: "com.tencent.wetype",
+      name: "微信输入法",
+      groups: [
+        {
+          key: 1,
+          name: "弹窗类-拼写Plus关闭功能时跳过弹窗",
+          desc: "拼写Plus关闭功能时自动点击关闭",
+          rules: [
+            {
+              fastQuery: true,
+              activityIds: ".plugin.hld.reactnative.activity.SimpleReactActivity",
+              matches: [
+                "[text=\"拼写Plus\"]",
+                "@[desc=\"关闭\"] -3 [text^=\"关闭「\"]",
+              ],
+            },
+          ],
+        },
+      ],
+    },
+    {
+      id: "com.yueme.itv",
+      name: "小翼管家",
+      groups: [
+        {
+          key: 1,
+          name: "弹窗类-主页弹窗广告",
+          desc: "关闭首页弹窗广告",
+          rules: [
+            {
+              matches: [
+                "@[vid=\"img_close\"][visibleToUser=true] - [vid=\"content_layout\"] > * + [vid=\"adv_click\"]",
+              ],
+              fastQuery: true,
+              activityIds: [
+                "com.chinatelecom.smarthome.module.mainpage.ui.SmartHomeActivity",
+              ],
+            },
+          ],
+        },
+        {
+          key: 2,
+          name: "局部类-首页推广局部广告",
+          desc: "自动关闭首页推广局部小广告",
+          rules: [
+            {
+              fastQuery: true,
+              activityIds: "com.chinatelecom.smarthome.module.mainpage.ui.SmartHomeActivity",
+              matches: "@[vid=\"img_close\"][visibleToUser=true] <<n [vid=\"drag_layout\"]",
+            },
+          ],
+        },
+      ],
+    },
+    {
+      id: "com.zhipuai.qingyan",
+      name: "智谱清言",
+      groups: [
+        {
+          key: 1,
+          name: "弹窗类-自动跳过更新",
+          desc: "弹窗类-自动跳过更新",
+          resetMatch: "app",
+          rules: [
+            {
+              matches: [
+                "[vid=\"tv_confirm_cancel\"][visibleToUser=true]",
+              ],
+              fastQuery: true,
+              activityIds: [
+                ".homepager.HomePagerActivity",
+              ],
+            },
+          ],
+        },
+        {
+          key: 2,
+          name: "功能类-自动忽略首页推荐",
+          desc: "自动忽略首页智能体推荐",
+          rules: [
+            {
+              key: 0,
+              action: "longClick",
+              matches: [
+                "@[vid=\"rl_parent\"] > [vid=\"iv_main_agent_avatar\"]",
+              ],
+              fastQuery: true,
+              actionMaximum: 1,
+              resetMatch: "app",
+              activityIds: [
+                "com.zhipuai.qingyan.homepager.HomePagerActivity",
+              ],
+            },
+            {
+              key: 3,
+              preKeys: [
+                0,
+              ],
+              matches: [
+                "[vid=\"ll_homemenu_remove\"]",
+              ],
+              fastQuery: true,
+              activityIds: [
+                "com.zhipuai.qingyan.homepager.HomePagerActivity",
+              ],
+            },
+          ],
+        },
+      ],
+    },
+    {
+      id: "com.digitalchina.mobile.dfhfz1",
+      name: "e福州",
+      groups: [
+        {
+          key: 1,
+          name: "弹窗类-首页弹窗",
+          desc: "自动关闭首页\"银行卡重新签约\"弹窗",
+          matchTime: 10000,
+          actionMaximum: 1,
+          resetMatch: "app",
+          rules: [
+            {
+              activityIds: "com.systoon.toon.business.main.view.MainFunctionActivity",
+              fastQuery: true,
+              matches: "@[vid=\"closeBtn\"][visibleToUser=true] - [vid=\"rl_content\"] < RelativeLayout",
+              snapshotUrls: "https://i.gkd.li/i/24785999",
+            },
+          ],
+        },
+      ],
+    },
+    {
+      id: "com.bankofbeijing.mobilebanking",
+      name: "北京银行",
+      groups: [
+        {
+          key: 1,
+          name: "启动广告",
+          activityIds: [
+            "com.yitong.mobile.biz.launcher.app.guide.GuideActivity",
+          ],
+          rules: [
+            {
+              fastQuery: true,
+              matches: "[text=\"跳过\"]",
+              snapshotUrls: "https://i.gkd.li/import/13028907",
+            },
+          ],
+        },
+      ],
+    },
+    {
+      id: "com.zuoyou.center",
+      name: "北通游戏厅",
+      groups: [
+        {
+          key: 1,
+          name: "启动弹窗（不稳定）",
+          activityIds: [
+            "com.zuoyou.center.ui.activity.MainActivity",
+          ],
+          rules: [
+            {
+              matchTime: 30000,
+              fastQuery: true,
+              matches: "FrameLayout > FrameLayout > FrameLayout > RelativeLayout > ImageView[id=`com.zuoyou.center:id/iv_close_icon`]",
+              snapshotUrls: "https://i.gkd.li/import/12827322",
+            },
+          ],
+        },
+        {
+          key: 2,
+          name: "启动广告",
+          activityIds: [
+            "com.zuoyou.center.ui.activity.SplashActivity",
+          ],
+          rules: [
+            {
+              matchTime: 10000,
+              fastQuery: true,
+              matches: "[text^=\"跳过\"]",
+              snapshotUrls: "https://i.gkd.li/import/13029162",
+            },
+          ],
+        },
+      ],
+    },
+    {
+      id: "com.bianlifeng.customer.android",
+      name: "便利蜂",
+      groups: [
+        {
+          key: 1,
+          name: "启动广告-加盟弹窗",
+          activityIds: [
+            "com.rnx.react.activityfork.RNXActivity1",
+          ],
+          rules: [
+            {
+              matchTime: 30000,
+              fastQuery: true,
+              matches: "[text^=\"跳过\"]",
+              snapshotUrls: "https://i.gkd.li/import/12827340",
+            },
+          ],
+        },
+      ],
+    },
+    {
+      id: "cn.kaiheila",
+      name: "KOOK",
+      groups: [
+        {
+          key: 1,
+          name: "启动广告",
+          activityIds: [
+            "cn.kaiheila.ad.UbixMaxSplashActivity",
+          ],
+          rules: [
+            {
+              matchTime: 10000,
+              fastQuery: true,
+              matches: "[id=\"cn.kaiheila:id/timerTv\"]",
+              snapshotUrls: "https://i.gkd.li/i/24307417",
+            },
+            {
+              matchTime: 10000,
+              fastQuery: true,
+              matches: "[vid=\"ptgSkipLayout\"]",
+              snapshotUrls: "https://i.gkd.li/i/24308214",
+            },
+            {
+              matchTime: 10000,
+              fastQuery: true,
+              matches: "[text^=\"跳过\"]",
+              snapshotUrls: "https://i.gkd.li/i/24308264",
+            },
+          ],
+        },
+      ],
+    },
+    {
+      id: "com.csii.bj.ui",
+      name: "掌上京彩",
+      groups: [
+        {
+          key: 1,
+          name: "启动广告",
+          activityIds: [
+            ".launcherlibrary.app.activity.MainActivity",
+          ],
+          rules: [
+            {
+              matchTime: 10000,
+              fastQuery: true,
+              matches: "[vid=\"rl_all\"] > [vid=\"window_close\"]",
+              snapshotUrls: "https://i.gkd.li/i/21175918",
+            },
+          ],
+        },
+      ],
+    },
+    {
+      id: "com.tianyancha.skyeye",
+      groups: [
+        {
+          key: 0,
+          name: "局部广告-首页会员横幅",
+          desc: "关闭首页会员促销横幅。16.10.21 已实测选择器命中、节点点击成功且横幅关闭按钮消失。",
+          enable: true,
+          fastQuery: true,
+          matchRoot: true,
+          activityIds: [
+            ".MainActivity",
+          ],
+          actionMaximum: 1,
+          resetMatch: "app",
+          rules: [
+            {
+              key: 0,
+              action: "clickNode",
+              matches: "[vid=\"banner_view\"] > @[vid=\"ivBannerClose\"][clickable=true][visibleToUser=true]",
+            },
+          ],
+        },
+        {
+          key: 1,
+          name: "局部广告-首页会员悬浮按钮",
+          desc: "16.10.21（161021）已实测唯一白色X关闭节点，节点点击成功且按钮消失；结构规则仅限此版本。",
+          enable: true,
+          fastQuery: true,
+          matchRoot: true,
+          activityIds: [
+            ".MainActivity",
+          ],
+          versionCodes: [
+            161021,
+          ],
+          actionMaximum: 1,
+          resetMatch: "app",
+          rules: [
+            {
+              key: 0,
+              action: "clickNode",
+              matches: "[vid=\"ll_main\"] > LinearLayout[id=null][childCount=2] > ImageView[id=null][clickable=true][width>200 && height>200] + @ImageView[id=null][childCount=0][clickable=true][visibleToUser=true][width>0 && width<150 && height>0 && height<150]",
+            },
+          ],
+        },
+      ],
+      name: "天眼查",
+    },
+    {
+      id: "com.yfdrive.student",
+      groups: [
+        {
+          key: 0,
+          name: "开屏广告-启动页广告",
+          desc: "仅在启动页广告容器内点击可见的跳过按钮。已在5.02.106（182）验证。",
+          fastQuery: true,
+          matchTime: 10000,
+          actionMaximum: 1,
+          resetMatch: "app",
+          activityIds: [
+            "com.qx.student.activity.student.StartActivity",
+          ],
+          rules: [
+            {
+              key: 0,
+              action: "clickCenter",
+              matches: "@[text=\"跳过\"][visibleToUser=true] <<n [vid=\"splash_container\"]",
+            },
+          ],
+        },
+      ],
+      name: "远方学车",
+    },
+    {
+      id: "com.umu168.wumu",
+      name: "唔姆",
+      groups: [
+        {
+          key: 0,
+          name: "开屏广告",
+          fastQuery: true,
+          actionMaximum: 1,
+          resetMatch: "app",
+          actionMaximumKey: 0,
+          priorityTime: 5000,
+          rules: [
+            {
+              key: 0,
+              action: "click",
+              matches: "@TextView[text^=\"跳过\"][visibleToUser=true][right>getPrev(5).width.div(2)][top<getPrev(5).height.div(2)] <n FrameLayout <n FrameLayout <n FrameLayout <n RelativeLayout < [vid=\"fl_splash\"] <<n [parent=null]",
+              snapshotUrls: "https://i.gkd.li/i/25939903",
+            },
+          ],
+        },
+      ],
+    },
+    {
       id: "app.morphe.android.youtube",
       name: "YouTube Morphe",
       groups: [
@@ -74671,10 +75619,10 @@
     },
   ],
   metadata: {
-    generatedAt: "2026-12-06T04:43:08Z",
-    totalApps: 1141,
+    generatedAt: "2026-12-06T09:45:36Z",
+    totalApps: 1178,
     totalGlobalGroups: 16,
-    sourceCount: 14,
+    sourceCount: 19,
     sources: {
       "Lin-arm": {
         url: "https://raw.githubusercontent.com/Lin-arm/GKD_subscription/main/dist/gkd.json5",
@@ -74757,6 +75705,36 @@
       yandongxu0821: {
         url: "https://raw.githubusercontent.com/yandongxu0821/gkd_subscription_rules/main/dist/gkd.json5",
         appCount: 24,
+        globalGroupCount: 0,
+        priority: "low",
+      },
+      "xiaobaiba999-SkipAd": {
+        url: "https://raw.githubusercontent.com/xiaobaiba999/skip-ad-subscription/main/dist/gkd.json5",
+        appCount: 112,
+        globalGroupCount: 1,
+        priority: "low",
+      },
+      lisrain: {
+        url: "https://raw.githubusercontent.com/lisrain/GKD_subscription/main/dist/gkd.json5",
+        appCount: 33,
+        globalGroupCount: 0,
+        priority: "low",
+      },
+      CKylinMC: {
+        url: "https://raw.githubusercontent.com/CKylinMC/gkd-rule-extras/main/dist/cky-gkd-rules.json",
+        appCount: 30,
+        globalGroupCount: 0,
+        priority: "low",
+      },
+      nisconder: {
+        url: "https://raw.githubusercontent.com/nisconder/Nisconder-GKD-Subscription/main/dist/gkd.json5",
+        appCount: 78,
+        globalGroupCount: 3,
+        priority: "low",
+      },
+      Moralts: {
+        url: "https://raw.githubusercontent.com/Moralts/GKD_subscription/main/dist/gkd.json5",
+        appCount: 6,
         globalGroupCount: 0,
         priority: "low",
       },
