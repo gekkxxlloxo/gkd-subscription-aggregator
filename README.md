@@ -3,8 +3,8 @@
 <img src="assets/neon-banner.svg" alt="GKD Subscription Aggregator" width="100%">
 
 <p>
-<img src="https://img.shields.io/badge/SOURCES-18-ff2d95?style=for-the-badge" alt="18 sources">
-<img src="https://img.shields.io/badge/APPS-1177%2B-00f0ff?style=for-the-badge" alt="1177 plus apps">
+<img src="https://img.shields.io/badge/SOURCES-19-ff2d95?style=for-the-badge" alt="19 sources">
+<img src="https://img.shields.io/badge/APPS-1178%2B-00f0ff?style=for-the-badge" alt="1178 plus apps">
 <img src="https://img.shields.io/badge/SYNC-DAILY-b026ff?style=for-the-badge" alt="daily sync">
 <img src="https://img.shields.io/badge/CUSTOM-RULES-fcee0a?style=for-the-badge" alt="custom rules">
 <img src="https://github.com/gekkxxlloxo/gkd-subscription-aggregator/actions/workflows/sync.yml/badge.svg?branch=main" alt="sync workflow status">
@@ -25,13 +25,13 @@
 https://raw.githubusercontent.com/gekkxxlloxo/gkd-subscription-aggregator/main/merged.json5
 ```
 
-产物由 GitHub Actions 每天生成并提交，当前约 **1177 个应用**，实时数量以文件里的 `metadata` 为准。
+产物由 GitHub Actions 每天生成并提交，当前约 **1178 个应用**，实时数量以文件里的 `metadata` 为准。
 
 <div align="center"><img src="assets/neon-divider.svg" width="100%" height="20" alt=""></div>
 
 ## ⚡ 核心能力 / FEATURES
 
-- 🟣 **多源聚合** 18 个上游订阅，按 `appId` 智能去重，同一应用保留最高优先级源的规则
+- 🟣 **多源聚合** 19 个上游订阅，按 `appId` 智能去重，同一应用保留最高优先级源的规则
 - 🔵 **镜像回退** 主源失败时自动切换 jsDelivr / npmmirror / gitmirror
 - 🟢 **常驻自定义规则** 用户提供的 GKD 快照可转成规则，每次同步自动并入，不会被上游覆盖
 - 🟡 **定时同步** 每天北京时间 08:00 自动运行，也支持手动触发
@@ -61,6 +61,7 @@ https://raw.githubusercontent.com/gekkxxlloxo/gkd-subscription-aggregator/main/m
 | lisrain | 🟢 low | 自用补充，京东快递/微信输入法/智谱清言等 7 个 |
 | CKylinMC | 🟢 low | 补充规则库，便利蜂/北京银行/KOOK 等 5 个 |
 | nisconder | 🟢 low | 个人订阅，天眼查/远方学车 2 个 |
+| Moralts | 🟢 low | 个人自用补充，新增唔姆开屏跳过；其余应用已被其他源覆盖 |
 
 <div align="center"><img src="assets/neon-divider.svg" width="100%" height="20" alt=""></div>
 
@@ -119,7 +120,7 @@ https://raw.githubusercontent.com/gekkxxlloxo/gkd-subscription-aggregator/main/m
 
 <div align="center">
 
-<img src="assets/neon-divider.svg" width="100%" height="20" alt="">
+<img src="assets/neon-divider.svg" width="100%" alt="">
 
 <sub>BUILT WITH LIGHT AND LOGIC / GKD SUBSCRIPTION AGGREGATOR</sub>
 
