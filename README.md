@@ -3,8 +3,8 @@
 <img src="assets/neon-banner.svg" alt="GKD Subscription Aggregator" width="100%">
 
 <p>
-<img src="https://img.shields.io/badge/SOURCES-14-ff2d95?style=for-the-badge" alt="14 sources">
-<img src="https://img.shields.io/badge/APPS-1128%2B-00f0ff?style=for-the-badge" alt="1128 plus apps">
+<img src="https://img.shields.io/badge/SOURCES-18-ff2d95?style=for-the-badge" alt="18 sources">
+<img src="https://img.shields.io/badge/APPS-1177%2B-00f0ff?style=for-the-badge" alt="1177 plus apps">
 <img src="https://img.shields.io/badge/SYNC-DAILY-b026ff?style=for-the-badge" alt="daily sync">
 <img src="https://img.shields.io/badge/CUSTOM-RULES-fcee0a?style=for-the-badge" alt="custom rules">
 <img src="https://github.com/gekkxxlloxo/gkd-subscription-aggregator/actions/workflows/sync.yml/badge.svg?branch=main" alt="sync workflow status">
@@ -25,13 +25,13 @@
 https://raw.githubusercontent.com/gekkxxlloxo/gkd-subscription-aggregator/main/merged.json5
 ```
 
-产物由 GitHub Actions 每天生成并提交，当前约 **1128 个应用**，实时数量以文件里的 `metadata` 为准。
+产物由 GitHub Actions 每天生成并提交，当前约 **1177 个应用**，实时数量以文件里的 `metadata` 为准。
 
 <div align="center"><img src="assets/neon-divider.svg" width="100%" height="20" alt=""></div>
 
 ## ⚡ 核心能力 / FEATURES
 
-- 🟣 **多源聚合** 14 个上游订阅，按 `appId` 智能去重，同一应用保留最高优先级源的规则
+- 🟣 **多源聚合** 18 个上游订阅，按 `appId` 智能去重，同一应用保留最高优先级源的规则
 - 🔵 **镜像回退** 主源失败时自动切换 jsDelivr / npmmirror / gitmirror
 - 🟢 **常驻自定义规则** 用户提供的 GKD 快照可转成规则，每次同步自动并入，不会被上游覆盖
 - 🟡 **定时同步** 每天北京时间 08:00 自动运行，也支持手动触发
@@ -57,6 +57,10 @@ https://raw.githubusercontent.com/gekkxxlloxo/gkd-subscription-aggregator/main/m
 | AIsouler-Lite | 🟢 low | AIsouler 精简版 |
 | Dear-Ded | 🟢 low | 清净精选订阅，署名聚合+每日增量，补 20 个小众应用 |
 | yandongxu0821 | 🟢 low | 小众应用补充，百度翻译/掌上看家等 4 个 |
+| xiaobaiba999-SkipAd | 🟢 low | 开屏卫士，补携程/飞猪/银行/出行等 22 个开屏应用 |
+| lisrain | 🟢 low | 自用补充，京东快递/微信输入法/智谱清言等 7 个 |
+| CKylinMC | 🟢 low | 补充规则库，便利蜂/北京银行/KOOK 等 5 个 |
+| nisconder | 🟢 low | 个人订阅，天眼查/远方学车 2 个 |
 
 <div align="center"><img src="assets/neon-divider.svg" width="100%" height="20" alt=""></div>
 
@@ -76,6 +80,12 @@ https://raw.githubusercontent.com/gekkxxlloxo/gkd-subscription-aggregator/main/m
 | 9008 | 微信 | 小程序促销弹窗关闭(FamilyMart) |
 | 9009 | 微信 | 小程序促销弹窗关闭(银泰) |
 | 9010 | 微信 | 小程序顶部横幅广告关闭 |
+| 9011 | YY | 闪耀发言活动弹窗关闭X |
+| 9012 | Keep | 会员营销弹窗底部关闭X |
+| 9013 | 微信 | 小程序瑞幸优惠券弹窗右上角X |
+| 9014 | 微信 | 小程序e充电福利轮播弹窗底部X |
+| 9015 | 微信 | 小程序e充电顶部横幅右上角X |
+| 9016 | 微信 | 小程序瑞幸换购弹窗底部X |
 
 想加规则？发一份 GKD 快照给维护者，规则做好后更新订阅即可生效。
 
