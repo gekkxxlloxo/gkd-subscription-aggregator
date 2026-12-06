@@ -248,6 +248,22 @@
             },
           ],
         },
+        {
+          key: 9016,
+          name: '全屏广告-小程序-瑞幸换购弹窗-底部关闭X(快照定制)',
+          activityIds: ['.plugin.appbrand.ui.AppBrandUI'],
+          rules: [
+            {
+              // 瑞幸咖啡确认订单页"超值换购"促销弹窗底部的白色圆圈 X(叠在提交订单条左侧)
+              // H5 广告: X 是 WebView 内 View 容器包 TextView 图标，无稳定 id/vid，clickable=false
+              // 快照验证(2026-12-06, AppBrandUI00, 1440x3168): 节点165 View 668,2912-772,3016 (104x104)，中心(720,2964)
+              // 兄弟节点164 id=feb617cc--onAddRecommend text="一键换购"(220,2628-1220,2768)，下一个兄弟即关闭钮
+              // id 前缀 hash 随机，用 ~= 匹配 onAddRecommend 后缀；104x104 尺寸全树唯一
+              matches: '[id~="onAddRecommend"] + View[width>98][width<112][height>98][height<112]',
+              action: 'clickCenter',
+            },
+          ],
+        },
       ],
     },
     {
