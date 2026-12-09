@@ -28878,7 +28878,7 @@
               ],
               matches: [
                 "[id=\"android:id/content\"][height>prev.height.plus(100)] >n [id=\"android:id/content\"][height>500]",
-                "(@[clickable=true] > [visibleToUser=true][text^=\"展开\"][text$=\"回复\" || text$=\"更多\"]) || ([clickable=true][text=\"展开\"])",
+                "(@[clickable=true] > [visibleToUser=true][text^=\"展开\"][text$=\"回复\" || text$=\"更多\"]) || ([clickable=true][text=\"展开\"][visibleToUser=true])",
               ],
               snapshotUrls: [
                 "https://i.gkd.li/i/35147917",
@@ -75679,7 +75679,7 @@
     },
   ],
   metadata: {
-    generatedAt: "2026-12-08T08:56:18Z",
+    generatedAt: "2026-12-09T08:23:29Z",
     totalApps: 1178,
     totalGlobalGroups: 16,
     sourceCount: 19,
