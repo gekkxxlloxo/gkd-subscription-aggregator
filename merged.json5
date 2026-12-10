@@ -75679,7 +75679,7 @@
     },
   ],
   metadata: {
-    generatedAt: "2026-12-09T08:23:29Z",
+    generatedAt: "2026-12-10T11:56:13Z",
     totalApps: 1178,
     totalGlobalGroups: 16,
     sourceCount: 19,
@@ -75753,7 +75753,7 @@
       VolcanoSAhrimp: {
         url: "https://raw.githubusercontent.com/VolcanoSAhrimp/gkd-rule/main/dist/gkd.json5",
         appCount: 793,
-        globalGroupCount: 3,
+        globalGroupCount: 4,
         priority: "medium",
       },
       "Dear-Ded": {
