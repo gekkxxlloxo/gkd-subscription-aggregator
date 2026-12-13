@@ -53438,6 +53438,19 @@
             },
           ],
         },
+        {
+          key: 9020,
+          name: "全屏广告-小程序-山姆开业弹窗-底部关闭X(快照定制)",
+          activityIds: [
+            ".plugin.appbrand.ui.AppBrandUI",
+          ],
+          rules: [
+            {
+              matches: "View[width>1180][width<1205][height>1730][height<1760] > Image[width>105][width<120][height>110][height<122]",
+              action: "clickCenter",
+            },
+          ],
+        },
       ],
     },
     {
@@ -75793,7 +75806,7 @@
     },
   ],
   metadata: {
-    generatedAt: "2026-12-13T10:40:32Z",
+    generatedAt: "2026-12-13T15:36:17Z",
     totalApps: 1180,
     totalGlobalGroups: 16,
     sourceCount: 19,
