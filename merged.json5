@@ -11684,8 +11684,11 @@
           rules: [
             {
               activityIds: ".activity.MainActivity",
-              matches: "[text=\"下载\"] < @[clickable=true] -n [visibleToUser=true][text=\"下载文件\"]",
-              snapshotUrls: "https://i.gkd.li/i/35264146",
+              matches: "[text=\"下载\"] < @[clickable=true] -n [visibleToUser=true][text=\"下载文件\" || getChild(0).text=\"下载文件\"]",
+              snapshotUrls: [
+                "https://i.gkd.li/i/35264146",
+                "https://i.gkd.li/i/36259103",
+              ],
               exampleUrls: "https://e.gkd.li/85733b49-2631-4771-a112-5a7e53d736bb",
             },
           ],
@@ -75790,7 +75793,7 @@
     },
   ],
   metadata: {
-    generatedAt: "2026-12-12T12:50:39Z",
+    generatedAt: "2026-12-13T10:40:32Z",
     totalApps: 1180,
     totalGlobalGroups: 16,
     sourceCount: 19,
