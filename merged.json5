@@ -76169,7 +76169,7 @@
     },
   ],
   metadata: {
-    generatedAt: "2026-12-18T03:02:23Z",
+    generatedAt: "2026-12-19T02:59:07Z",
     totalApps: 1183,
     totalGlobalGroups: 16,
     sourceCount: 19,
@@ -76248,7 +76248,7 @@
       },
       "Dear-Ded": {
         url: "https://raw.githubusercontent.com/Dear-Ded/gkd-subscription/main/dist/gkd.json5",
-        appCount: 1131,
+        appCount: 1132,
         globalGroupCount: 16,
         priority: "low",
       },
