@@ -8182,6 +8182,7 @@
           enable: true,
         },
       ],
+      matchTime: 10000,
     },
     {
       key: 15,
@@ -75001,6 +75002,9 @@
             },
           ],
           order: -10,
+          matchTime: 10000,
+          actionMaximum: 2,
+          resetMatch: "app",
         },
         {
           key: 1,
@@ -75491,6 +75495,9 @@
             },
           ],
           order: -10,
+          matchTime: 10000,
+          actionMaximum: 2,
+          resetMatch: "app",
         },
       ],
     },
@@ -76645,7 +76652,7 @@
     },
   ],
   metadata: {
-    generatedAt: "2026-12-30T04:00:57Z",
+    generatedAt: "2026-12-31T04:10:05Z",
     totalApps: 1183,
     totalGlobalGroups: 16,
     sourceCount: 19,
